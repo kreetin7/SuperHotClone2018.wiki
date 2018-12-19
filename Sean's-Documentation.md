@@ -1,4 +1,4 @@
-# How you pick up/throw the gun in our SuperHot clone#
+# How you pick up/throw the gun in our SuperHot clone
 
 Picking up the gun item in the corridor level in our team's Superhot clone is dependent on three different scripts that communicate with each other. These scripts are: lookPickUp.cs (for item detection), itemPickUp.cs (for the actual picking/throwing up of the item), and handRaise.cs (for the animations that will play when picking up/throwing the item).
 
